@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uniform-scheduling-channel"
+version = "0.1.0"
+description = "An exact-entropy scheduling experiment for shared-secret covert communication under active sampling moderation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+plotting = ["matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["scheduling_channel*"]
+

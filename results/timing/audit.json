@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "run_id": "02cc7f44b0fe7d1c265e197fb051bd44",
+  "input_sha256": {
+    "manifest.json": "7844be96f39b59c7dc7b62d7976d3164144e2176e1e3ca1c9e50093137382bf4",
+    "metrics.jsonl": "d7f43b745fd686eecd59af8b7d9326f2707c193e87281918ecb22736de4ca931",
+    "public_views.jsonl": "41a9eab68f1ff9254950250b4552e503a7a783e5fc1781f69c113845e19e136e"
+  },
+  "sessions": 180,
+  "proposals": 17280,
+  "deliveries": 5760,
+  "recorded_source_draws": 1589760,
+  "collision_trials": 0,
+  "enumerated_bucket_domains": 0,
+  "checks": [
+    "strict payload-free public schema",
+    "valid canonical permutations",
+    "all HMAC proposal labels replayed",
+    "selected-message decoding with correct and wrong keys",
+    "deterministic moderator policy replay",
+    "completion/error/fallback/query/fixed-work counters",
+    "delivered inversion scores",
+    "unique session IDs and aligned record sets",
+    "completed prespecified run matrix",
+    "run identity and stable public-input SHA-256 hashes"
+  ],
+  "limitation": "Raw internal candidates are not retained; fixed-work internals are checked by tests and counters. Diagnostic keys and proposals are not retained: diagnostic auditing checks record counts, aggregate arithmetic, bucket sizes, and recomputed finite formulas, not the original HMAC assignments."
+}

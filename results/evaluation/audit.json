@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "run_id": "af98363549c086d0d1705fe554b0308f",
+  "input_sha256": {
+    "manifest.json": "cde968de82460a29cf9e39cd23ec70f12ead78daa0c637320d8aeec1488b7bdb",
+    "metrics.jsonl": "4e896edf93310f69940fa392ea3099e298bccc89f5364a0e53cedd91c0d23e7b",
+    "public_views.jsonl": "10d8d95e8949bdf5c07b23b2741fbadfbf3728d47ed105b867696040f0e76ee5",
+    "collision_trials.jsonl": "4c7e17fef0ce8ef5a584666653ed0f29660891a63570ac87d261ab589d045751",
+    "collision_summary.json": "2567af266811846a9621601d7b17af407903a35dfbfccc7f61573b8c4df0b5c0",
+    "enumerated_buckets.json": "4c019fcfa1c45ffd15f51dcd6c4bfde924459bdf3da6a92ab2089dd358313caa"
+  },
+  "sessions": 4600,
+  "proposals": 531200,
+  "deliveries": 147200,
+  "recorded_source_draws": 44928000,
+  "collision_trials": 30000,
+  "enumerated_bucket_domains": 60,
+  "checks": [
+    "strict payload-free public schema",
+    "valid canonical permutations",
+    "all HMAC proposal labels replayed",
+    "selected-message decoding with correct and wrong keys",
+    "deterministic moderator policy replay",
+    "completion/error/fallback/query/fixed-work counters",
+    "delivered inversion scores",
+    "unique session IDs and aligned record sets",
+    "completed prespecified run matrix",
+    "run identity and stable public-input SHA-256 hashes",
+    "complete collision-trial matrix and replayed aggregate counts",
+    "finite ideal-model predictions recomputed",
+    "complete enumerated-domain matrix, bucket partitions, and conditional formulas"
+  ],
+  "limitation": "Raw internal candidates are not retained; fixed-work internals are checked by tests and counters. Diagnostic keys and proposals are not retained: diagnostic auditing checks record counts, aggregate arithmetic, bucket sizes, and recomputed finite formulas, not the original HMAC assignments."
+}

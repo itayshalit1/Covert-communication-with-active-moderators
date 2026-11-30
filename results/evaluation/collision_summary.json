@@ -1,0 +1,68 @@
+[
+  {
+    "n": 4,
+    "trials": 10000,
+    "honest_collisions": 399,
+    "covert_collisions": 5367,
+    "proposal_errors": 4259,
+    "proposals": 20000,
+    "fallbacks": 4259,
+    "elapsed_seconds": 112.36908939993009,
+    "ideal": {
+      "n": 4,
+      "support_size": 24,
+      "chunk_bits": 4,
+      "cutoff": 183,
+      "mean_proposal_error": 0.21261731774109896,
+      "covert_collision_probability": 0.5353431909844224,
+      "honest_collision_probability": 0.041666666666666664,
+      "pair_total_variation": 0.4936765243177557,
+      "binomial_probability_sum": 1.0,
+      "qualification": "Finite ideal hidden-random-function calculation in floating-point arithmetic, not measured HMAC performance. TV applies only to two frozen-state proposals averaged over the hidden random function."
+    }
+  },
+  {
+    "n": 6,
+    "trials": 10000,
+    "honest_collisions": 16,
+    "covert_collisions": 244,
+    "proposal_errors": 0,
+    "proposals": 20000,
+    "fallbacks": 0,
+    "elapsed_seconds": 111.91208339994773,
+    "ideal": {
+      "n": 6,
+      "support_size": 720,
+      "chunk_bits": 4,
+      "cutoff": 183,
+      "mean_proposal_error": 3.032739159155325e-05,
+      "covert_collision_probability": 0.0227047455156542,
+      "honest_collision_probability": 0.001388888888888889,
+      "pair_total_variation": 0.02131585662676531,
+      "binomial_probability_sum": 1.0,
+      "qualification": "Finite ideal hidden-random-function calculation in floating-point arithmetic, not measured HMAC performance. TV applies only to two frozen-state proposals averaged over the hidden random function."
+    }
+  },
+  {
+    "n": 8,
+    "trials": 10000,
+    "honest_collisions": 1,
+    "covert_collisions": 3,
+    "proposal_errors": 0,
+    "proposals": 20000,
+    "fallbacks": 0,
+    "elapsed_seconds": 114.75261959992349,
+    "ideal": {
+      "n": 8,
+      "support_size": 40320,
+      "chunk_bits": 4,
+      "cutoff": 183,
+      "mean_proposal_error": 7.632758139788293e-06,
+      "covert_collision_probability": 0.0003969670514092316,
+      "honest_collision_probability": 2.48015873015873e-05,
+      "pair_total_variation": 0.0003721654641076443,
+      "binomial_probability_sum": 1.0,
+      "qualification": "Finite ideal hidden-random-function calculation in floating-point arithmetic, not measured HMAC performance. TV applies only to two frozen-state proposals averaged over the hidden random function."
+    }
+  }
+]

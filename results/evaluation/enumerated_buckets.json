@@ -1,0 +1,5282 @@
+[
+  {
+    "n": 4,
+    "trial": 0,
+    "bucket_sizes": [
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      3,
+      0,
+      3,
+      1,
+      1
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 1,
+    "bucket_sizes": [
+      2,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      3,
+      2,
+      3,
+      0,
+      2,
+      2,
+      0,
+      3,
+      1
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 2,
+    "bucket_sizes": [
+      1,
+      0,
+      1,
+      3,
+      0,
+      2,
+      3,
+      1,
+      1,
+      1,
+      0,
+      3,
+      4,
+      1,
+      1,
+      2
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 3,
+    "bucket_sizes": [
+      2,
+      1,
+      1,
+      2,
+      1,
+      3,
+      3,
+      2,
+      1,
+      0,
+      2,
+      1,
+      3,
+      2,
+      0,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 4,
+    "bucket_sizes": [
+      4,
+      1,
+      0,
+      2,
+      0,
+      3,
+      1,
+      2,
+      3,
+      0,
+      0,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "statistics": [
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 5,
+    "bucket_sizes": [
+      3,
+      4,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      2,
+      2,
+      1
+    ],
+    "statistics": [
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 6,
+    "bucket_sizes": [
+      1,
+      1,
+      3,
+      0,
+      4,
+      2,
+      1,
+      3,
+      0,
+      0,
+      0,
+      4,
+      0,
+      3,
+      1,
+      1
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 7,
+    "bucket_sizes": [
+      0,
+      1,
+      2,
+      1,
+      0,
+      2,
+      1,
+      3,
+      2,
+      2,
+      2,
+      0,
+      5,
+      0,
+      3,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.711763064519552e-19,
+        "collision_probability": 0.2
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 8,
+    "bucket_sizes": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      3,
+      5,
+      0,
+      1,
+      0,
+      2,
+      2,
+      5,
+      1,
+      3
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 2.711763064519552e-19,
+        "collision_probability": 0.2
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.711763064519552e-19,
+        "collision_probability": 0.2
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 9,
+    "bucket_sizes": [
+      3,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4,
+      4,
+      1
+    ],
+    "statistics": [
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 10,
+    "bucket_sizes": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      3,
+      2,
+      2,
+      2,
+      1,
+      0,
+      4,
+      2,
+      1,
+      2,
+      2
+    ],
+    "statistics": [
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 11,
+    "bucket_sizes": [
+      1,
+      0,
+      2,
+      1,
+      5,
+      1,
+      2,
+      1,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      3,
+      3
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.711763064519552e-19,
+        "collision_probability": 0.2
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 12,
+    "bucket_sizes": [
+      2,
+      4,
+      0,
+      1,
+      1,
+      3,
+      1,
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      3,
+      3,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 13,
+    "bucket_sizes": [
+      1,
+      2,
+      0,
+      3,
+      4,
+      0,
+      2,
+      1,
+      1,
+      0,
+      1,
+      2,
+      2,
+      1,
+      4,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 14,
+    "bucket_sizes": [
+      1,
+      4,
+      2,
+      3,
+      2,
+      3,
+      2,
+      0,
+      2,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 15,
+    "bucket_sizes": [
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      3,
+      3,
+      0,
+      2,
+      3,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 16,
+    "bucket_sizes": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      1,
+      2,
+      1,
+      2,
+      0,
+      3,
+      1,
+      1,
+      1,
+      3,
+      2
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 17,
+    "bucket_sizes": [
+      3,
+      1,
+      1,
+      0,
+      1,
+      1,
+      3,
+      1,
+      1,
+      0,
+      5,
+      3,
+      0,
+      2,
+      2,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 2.711763064519552e-19,
+        "collision_probability": 0.2
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 18,
+    "bucket_sizes": [
+      1,
+      0,
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      2,
+      0,
+      0,
+      2,
+      4,
+      3,
+      1,
+      1
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 2.4404712908634006e-11,
+        "collision_probability": 0.33333333331706355
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "trial": 19,
+    "bucket_sizes": [
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      0,
+      4,
+      1,
+      2,
+      4,
+      2,
+      0
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 0.00041451166616274243,
+        "collision_probability": 0.9991711559580272
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 3.2346848411560905e-15,
+        "collision_probability": 0.2499999999999984
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.4999998784672491
+      },
+      {
+        "proposal_error": 1.0,
+        "collision_probability": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 0,
+    "bucket_sizes": [
+      52,
+      49,
+      38,
+      43,
+      46,
+      52,
+      48,
+      40,
+      50,
+      39,
+      39,
+      41,
+      40,
+      48,
+      47,
+      48
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 1,
+    "bucket_sizes": [
+      38,
+      43,
+      28,
+      38,
+      43,
+      44,
+      50,
+      47,
+      44,
+      46,
+      44,
+      57,
+      45,
+      52,
+      48,
+      53
+    ],
+    "statistics": [
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 0.0007039931585551037,
+        "collision_probability": 0.03566401890509621
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 2.786947907618767e-07,
+        "collision_probability": 0.017543849870359698
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 2,
+    "bucket_sizes": [
+      37,
+      51,
+      53,
+      49,
+      44,
+      40,
+      49,
+      38,
+      42,
+      43,
+      47,
+      42,
+      43,
+      60,
+      50,
+      32
+    ],
+    "statistics": [
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.016666662615574968
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 0.000243689799245022,
+        "collision_probability": 0.031234771329634627
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 3,
+    "bucket_sizes": [
+      42,
+      43,
+      43,
+      49,
+      44,
+      38,
+      51,
+      45,
+      39,
+      53,
+      43,
+      51,
+      42,
+      51,
+      47,
+      39
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 4,
+    "bucket_sizes": [
+      38,
+      48,
+      51,
+      34,
+      48,
+      31,
+      49,
+      48,
+      48,
+      40,
+      44,
+      39,
+      56,
+      39,
+      59,
+      48
+    ],
+    "statistics": [
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 0.00031788553196860947,
+        "collision_probability": 0.032237559178511135
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 3.6720761380165044e-07,
+        "collision_probability": 0.017857129742587838
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 1.6033201067198058e-07,
+        "collision_probability": 0.016949147107389942
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 5,
+    "bucket_sizes": [
+      42,
+      51,
+      38,
+      42,
+      52,
+      52,
+      57,
+      50,
+      41,
+      39,
+      34,
+      40,
+      46,
+      44,
+      44,
+      48
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 2.786947907618767e-07,
+        "collision_probability": 0.017543849870359698
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 6,
+    "bucket_sizes": [
+      38,
+      44,
+      48,
+      35,
+      36,
+      45,
+      50,
+      48,
+      46,
+      44,
+      56,
+      43,
+      41,
+      43,
+      52,
+      51
+    ],
+    "statistics": [
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 0.00010952865035417465,
+        "collision_probability": 0.02856517015167937
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 3.6720761380165044e-07,
+        "collision_probability": 0.017857129742587838
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 7,
+    "bucket_sizes": [
+      31,
+      38,
+      56,
+      46,
+      51,
+      36,
+      41,
+      51,
+      34,
+      51,
+      52,
+      39,
+      56,
+      54,
+      36,
+      48
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00031788553196860947,
+        "collision_probability": 0.032237559178511135
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 3.6720761380165044e-07,
+        "collision_probability": 0.017857129742587838
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 3.6720761380165044e-07,
+        "collision_probability": 0.017857129742587838
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 8,
+    "bucket_sizes": [
+      28,
+      47,
+      40,
+      53,
+      38,
+      47,
+      59,
+      41,
+      55,
+      43,
+      37,
+      45,
+      48,
+      57,
+      36,
+      46
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.0007039931585551037,
+        "collision_probability": 0.03566401890509621
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 1.6033201067198058e-07,
+        "collision_probability": 0.016949147107389942
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 4.836311256807104e-07,
+        "collision_probability": 0.018181800595236396
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 2.786947907618767e-07,
+        "collision_probability": 0.017543849870359698
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 9,
+    "bucket_sizes": [
+      39,
+      54,
+      33,
+      40,
+      43,
+      47,
+      53,
+      45,
+      42,
+      49,
+      45,
+      48,
+      38,
+      47,
+      56,
+      41
+    ],
+    "statistics": [
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 0.00018673943263804605,
+        "collision_probability": 0.030291713869133194
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 3.6720761380165044e-07,
+        "collision_probability": 0.017857129742587838
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 10,
+    "bucket_sizes": [
+      53,
+      34,
+      40,
+      50,
+      37,
+      47,
+      47,
+      44,
+      52,
+      59,
+      46,
+      33,
+      43,
+      47,
+      41,
+      47
+    ],
+    "statistics": [
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 1.6033201067198058e-07,
+        "collision_probability": 0.016949147107389942
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 0.00018673943263804605,
+        "collision_probability": 0.030291713869133194
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 11,
+    "bucket_sizes": [
+      41,
+      54,
+      52,
+      45,
+      58,
+      47,
+      41,
+      47,
+      34,
+      54,
+      40,
+      47,
+      41,
+      51,
+      34,
+      34
+    ],
+    "statistics": [
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 2.1142932366477024e-07,
+        "collision_probability": 0.01724137201967933
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 12,
+    "bucket_sizes": [
+      34,
+      43,
+      50,
+      45,
+      42,
+      33,
+      47,
+      49,
+      54,
+      52,
+      51,
+      34,
+      57,
+      38,
+      39,
+      52
+    ],
+    "statistics": [
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 0.00018673943263804605,
+        "collision_probability": 0.030291713869133194
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 2.786947907618767e-07,
+        "collision_probability": 0.017543849870359698
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 13,
+    "bucket_sizes": [
+      38,
+      39,
+      35,
+      43,
+      48,
+      43,
+      45,
+      48,
+      52,
+      39,
+      48,
+      52,
+      37,
+      58,
+      35,
+      60
+    ],
+    "statistics": [
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 0.00010952865035417465,
+        "collision_probability": 0.02856517015167937
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 2.1142932366477024e-07,
+        "collision_probability": 0.01724137201967933
+      },
+      {
+        "proposal_error": 0.00010952865035417465,
+        "collision_probability": 0.02856517015167937
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.016666662615574968
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 14,
+    "bucket_sizes": [
+      46,
+      49,
+      49,
+      41,
+      49,
+      40,
+      43,
+      54,
+      29,
+      42,
+      50,
+      39,
+      58,
+      48,
+      47,
+      36
+    ],
+    "statistics": [
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 0.0005403010637163275,
+        "collision_probability": 0.03444550696721974
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 2.1142932366477024e-07,
+        "collision_probability": 0.01724137201967933
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 15,
+    "bucket_sizes": [
+      43,
+      53,
+      44,
+      61,
+      42,
+      44,
+      39,
+      35,
+      50,
+      60,
+      43,
+      35,
+      42,
+      51,
+      40,
+      38
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 9.20839676877391e-08,
+        "collision_probability": 0.016393439603804492
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 0.00010952865035417465,
+        "collision_probability": 0.02856517015167937
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.016666662615574968
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 0.00010952865035417465,
+        "collision_probability": 0.02856517015167937
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 16,
+    "bucket_sizes": [
+      47,
+      33,
+      56,
+      40,
+      40,
+      42,
+      42,
+      42,
+      36,
+      45,
+      62,
+      48,
+      48,
+      41,
+      43,
+      55
+    ],
+    "statistics": [
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 0.00018673943263804605,
+        "collision_probability": 0.030291713869133194
+      },
+      {
+        "proposal_error": 3.6720761380165044e-07,
+        "collision_probability": 0.017857129742587838
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 1.6718108164659987e-05,
+        "collision_probability": 0.023808727716201898
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 6.974156431248738e-08,
+        "collision_probability": 0.016129030008336723
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 4.836311256807104e-07,
+        "collision_probability": 0.018181800595236396
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 17,
+    "bucket_sizes": [
+      60,
+      43,
+      49,
+      40,
+      40,
+      44,
+      35,
+      37,
+      57,
+      40,
+      54,
+      53,
+      37,
+      43,
+      38,
+      50
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.215327590006929e-07,
+        "collision_probability": 0.016666662615574968
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.022726830165826415
+      },
+      {
+        "proposal_error": 0.00010952865035417465,
+        "collision_probability": 0.02856517015167937
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 2.786947907618767e-07,
+        "collision_probability": 0.017543849870359698
+      },
+      {
+        "proposal_error": 2.8660527430638813e-05,
+        "collision_probability": 0.02499856699537209
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 4.905617870053881e-05,
+        "collision_probability": 0.026313207636399855
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 18,
+    "bucket_sizes": [
+      39,
+      37,
+      47,
+      39,
+      48,
+      34,
+      49,
+      51,
+      49,
+      57,
+      45,
+      53,
+      34,
+      50,
+      43,
+      45
+    ],
+    "statistics": [
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 1.4492146131439221e-06,
+        "collision_probability": 0.019607786305353612
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 2.786947907618767e-07,
+        "collision_probability": 0.017543849870359698
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 0.00014304290696388387,
+        "collision_probability": 0.029403351048866502
+      },
+      {
+        "proposal_error": 1.9047678289281206e-06,
+        "collision_probability": 0.01999992380936482
+      },
+      {
+        "proposal_error": 1.276084761300732e-05,
+        "collision_probability": 0.023255220429719906
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.022221892187720676
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "trial": 19,
+    "bucket_sizes": [
+      39,
+      36,
+      46,
+      41,
+      55,
+      54,
+      48,
+      47,
+      36,
+      37,
+      39,
+      53,
+      49,
+      41,
+      47,
+      52
+    ],
+    "statistics": [
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.021738884293154005
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 4.836311256807104e-07,
+        "collision_probability": 0.018181800595236396
+      },
+      {
+        "proposal_error": 6.367032859956359e-07,
+        "collision_probability": 0.01851849493692345
+      },
+      {
+        "proposal_error": 3.286473402892552e-06,
+        "collision_probability": 0.02083319639718264
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 8.383391884170022e-05,
+        "collision_probability": 0.027773120543342886
+      },
+      {
+        "proposal_error": 6.414191571757458e-05,
+        "collision_probability": 0.027023560013665595
+      },
+      {
+        "proposal_error": 3.750374465571064e-05,
+        "collision_probability": 0.025639102410199222
+      },
+      {
+        "proposal_error": 8.378779467939186e-07,
+        "collision_probability": 0.018867892910280456
+      },
+      {
+        "proposal_error": 2.5025014858005685e-06,
+        "collision_probability": 0.020408061122525474
+      },
+      {
+        "proposal_error": 2.1893835284938044e-05,
+        "collision_probability": 0.024389175922871074
+      },
+      {
+        "proposal_error": 4.314295679328535e-06,
+        "collision_probability": 0.021276412158054345
+      },
+      {
+        "proposal_error": 1.1021628949017194e-06,
+        "collision_probability": 0.019230726839913836
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 0,
+    "bucket_sizes": [
+      2511,
+      2538,
+      2528,
+      2475,
+      2618,
+      2560,
+      2505,
+      2547,
+      2616,
+      2504,
+      2521,
+      2480,
+      2436,
+      2488,
+      2494,
+      2499
+    ],
+    "statistics": [
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 6.805952369592202e-06,
+        "collision_probability": 0.00039400566908774366
+      },
+      {
+        "proposal_error": 7.143672015605631e-06,
+        "collision_probability": 0.00039556396863544874
+      },
+      {
+        "proposal_error": 9.232120467637616e-06,
+        "collision_probability": 0.0004040329437777256
+      },
+      {
+        "proposal_error": 4.617718074007922e-06,
+        "collision_probability": 0.000381967442546469
+      },
+      {
+        "proposal_error": 6.117832475129245e-06,
+        "collision_probability": 0.0003906202204589902
+      },
+      {
+        "proposal_error": 7.985008392321466e-06,
+        "collision_probability": 0.00039919522157732515
+      },
+      {
+        "proposal_error": 6.515605842263877e-06,
+        "collision_probability": 0.00039261365089659643
+      },
+      {
+        "proposal_error": 4.662762623017536e-06,
+        "collision_probability": 0.00038225943214755496
+      },
+      {
+        "proposal_error": 8.023743777679436e-06,
+        "collision_probability": 0.00039935461365059425
+      },
+      {
+        "proposal_error": 7.38994177403718e-06,
+        "collision_probability": 0.00039666212620972045
+      },
+      {
+        "proposal_error": 9.011572592221818e-06,
+        "collision_probability": 0.00040321853908925257
+      },
+      {
+        "proposal_error": 1.1147069886252247e-05,
+        "collision_probability": 0.0004104998793072556
+      },
+      {
+        "proposal_error": 8.669544802532409e-06,
+        "collision_probability": 0.00040192229139489506
+      },
+      {
+        "proposal_error": 8.421525063973555e-06,
+        "collision_probability": 0.00040095555614493597
+      },
+      {
+        "proposal_error": 8.220241812133196e-06,
+        "collision_probability": 0.00040015348522945697
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 1,
+    "bucket_sizes": [
+      2460,
+      2449,
+      2613,
+      2479,
+      2534,
+      2554,
+      2514,
+      2528,
+      2510,
+      2477,
+      2476,
+      2608,
+      2483,
+      2593,
+      2488,
+      2554
+    ],
+    "statistics": [
+      {
+        "proposal_error": 9.926491449464695e-06,
+        "collision_probability": 0.0004064959947650564
+      },
+      {
+        "proposal_error": 1.0468481038185407e-05,
+        "collision_probability": 0.0004083213814432828
+      },
+      {
+        "proposal_error": 4.731150085993249e-06,
+        "collision_probability": 0.00038269825400832864
+      },
+      {
+        "proposal_error": 9.05525890345109e-06,
+        "collision_probability": 0.00040338115755125554
+      },
+      {
+        "proposal_error": 6.939091495157197e-06,
+        "collision_probability": 0.0003946275145494829
+      },
+      {
+        "proposal_error": 6.298326372097284e-06,
+        "collision_probability": 0.0003915377460413498
+      },
+      {
+        "proposal_error": 7.644653416679677e-06,
+        "collision_probability": 0.00039776639250417405
+      },
+      {
+        "proposal_error": 7.143672015605631e-06,
+        "collision_probability": 0.00039556396863544874
+      },
+      {
+        "proposal_error": 7.794103494236098e-06,
+        "collision_probability": 0.0003984001640867698
+      },
+      {
+        "proposal_error": 9.143264394801495e-06,
+        "collision_probability": 0.00040370678787254
+      },
+      {
+        "proposal_error": 9.187585599397368e-06,
+        "collision_probability": 0.0004038698000479546
+      },
+      {
+        "proposal_error": 4.847352903103003e-06,
+        "collision_probability": 0.0003834318655365474
+      },
+      {
+        "proposal_error": 8.881767350104508e-06,
+        "collision_probability": 0.0004027314686062675
+      },
+      {
+        "proposal_error": 5.213267367534185e-06,
+        "collision_probability": 0.00038564966197235286
+      },
+      {
+        "proposal_error": 8.669544802532409e-06,
+        "collision_probability": 0.00040192229139489506
+      },
+      {
+        "proposal_error": 6.298326372097284e-06,
+        "collision_probability": 0.0003915377460413498
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 2,
+    "bucket_sizes": [
+      2571,
+      2511,
+      2531,
+      2561,
+      2511,
+      2514,
+      2617,
+      2466,
+      2574,
+      2575,
+      2494,
+      2429,
+      2423,
+      2536,
+      2490,
+      2517
+    ],
+    "statistics": [
+      {
+        "proposal_error": 5.800184429158986e-06,
+        "collision_probability": 0.00038894920251539283
+      },
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 7.040642790269938e-06,
+        "collision_probability": 0.00039509518718581994
+      },
+      {
+        "proposal_error": 6.088254362082322e-06,
+        "collision_probability": 0.00039046771711474294
+      },
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 7.644653416679677e-06,
+        "collision_probability": 0.00039776639250417405
+      },
+      {
+        "proposal_error": 4.640185988833702e-06,
+        "collision_probability": 0.00038211338160147053
+      },
+      {
+        "proposal_error": 9.642719784734653e-06,
+        "collision_probability": 0.00040550718356020674
+      },
+      {
+        "proposal_error": 5.7164369795539015e-06,
+        "collision_probability": 0.0003884959468379747
+      },
+      {
+        "proposal_error": 5.6887892822427905e-06,
+        "collision_probability": 0.0003883450960994197
+      },
+      {
+        "proposal_error": 8.421525063973555e-06,
+        "collision_probability": 0.00040095555614493597
+      },
+      {
+        "proposal_error": 1.1530403122040889e-05,
+        "collision_probability": 0.000411682560450897
+      },
+      {
+        "proposal_error": 1.1869390507831273e-05,
+        "collision_probability": 0.00041270171744485116
+      },
+      {
+        "proposal_error": 6.872201279023681e-06,
+        "collision_probability": 0.00039431634686428976
+      },
+      {
+        "proposal_error": 8.586074797572403e-06,
+        "collision_probability": 0.0004015995292887461
+      },
+      {
+        "proposal_error": 7.534439348463429e-06,
+        "collision_probability": 0.0003972923842597738
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 3,
+    "bucket_sizes": [
+      2469,
+      2473,
+      2505,
+      2571,
+      2560,
+      2606,
+      2546,
+      2554,
+      2555,
+      2379,
+      2432,
+      2580,
+      2503,
+      2550,
+      2595,
+      2442
+    ],
+    "statistics": [
+      {
+        "proposal_error": 9.503874319972186e-06,
+        "collision_probability": 0.00040501457770254166
+      },
+      {
+        "proposal_error": 9.321835297306867e-06,
+        "collision_probability": 0.000404359626535374
+      },
+      {
+        "proposal_error": 7.985008392321466e-06,
+        "collision_probability": 0.00039919522157732515
+      },
+      {
+        "proposal_error": 5.800184429158986e-06,
+        "collision_probability": 0.00038894920251539283
+      },
+      {
+        "proposal_error": 6.117832475129245e-06,
+        "collision_probability": 0.0003906202204589902
+      },
+      {
+        "proposal_error": 4.8946248767382635e-06,
+        "collision_probability": 0.00038372609776510334
+      },
+      {
+        "proposal_error": 6.547248364726022e-06,
+        "collision_probability": 0.00039276783407267337
+      },
+      {
+        "proposal_error": 6.298326372097284e-06,
+        "collision_probability": 0.0003915377460413498
+      },
+      {
+        "proposal_error": 6.2678804446253445e-06,
+        "collision_probability": 0.0003913845261373992
+      },
+      {
+        "proposal_error": 1.4677419962739708e-05,
+        "collision_probability": 0.00042033234358512355
+      },
+      {
+        "proposal_error": 1.1364537872945713e-05,
+        "collision_probability": 0.00041117486474576354
+      },
+      {
+        "proposal_error": 5.552532990954601e-06,
+        "collision_probability": 0.0003875925949484328
+      },
+      {
+        "proposal_error": 8.062666037163883e-06,
+        "collision_probability": 0.00039951413293537154
+      },
+      {
+        "proposal_error": 6.4215879404919275e-06,
+        "collision_probability": 0.00039215182622279995
+      },
+      {
+        "proposal_error": 5.162935231000088e-06,
+        "collision_probability": 0.000385352475590762
+      },
+      {
+        "proposal_error": 1.0828604152563998e-05,
+        "collision_probability": 0.000409491540915853
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 4,
+    "bucket_sizes": [
+      2500,
+      2472,
+      2532,
+      2446,
+      2528,
+      2575,
+      2506,
+      2553,
+      2511,
+      2525,
+      2451,
+      2490,
+      2567,
+      2595,
+      2544,
+      2525
+    ],
+    "statistics": [
+      {
+        "proposal_error": 8.180563047524664e-06,
+        "collision_probability": 0.0003999934555781001
+      },
+      {
+        "proposal_error": 9.367017322095906e-06,
+        "collision_probability": 0.0004045231658814027
+      },
+      {
+        "proposal_error": 7.006629191570663e-06,
+        "collision_probability": 0.0003949391732993677
+      },
+      {
+        "proposal_error": 1.0621337432678835e-05,
+        "collision_probability": 0.0004088220594624829
+      },
+      {
+        "proposal_error": 7.143672015605631e-06,
+        "collision_probability": 0.00039556396863544874
+      },
+      {
+        "proposal_error": 5.6887892822427905e-06,
+        "collision_probability": 0.0003883450960994197
+      },
+      {
+        "proposal_error": 7.946458988773361e-06,
+        "collision_probability": 0.0003990359565639878
+      },
+      {
+        "proposal_error": 6.328919377153589e-06,
+        "collision_probability": 0.00039169108586134294
+      },
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      },
+      {
+        "proposal_error": 1.0367794249198924e-05,
+        "collision_probability": 0.0004079882760203794
+      },
+      {
+        "proposal_error": 8.586074797572403e-06,
+        "collision_probability": 0.0004015995292887461
+      },
+      {
+        "proposal_error": 5.913748711165443e-06,
+        "collision_probability": 0.0003895551899259556
+      },
+      {
+        "proposal_error": 5.162935231000088e-06,
+        "collision_probability": 0.000385352475590762
+      },
+      {
+        "proposal_error": 6.610992620547238e-06,
+        "collision_probability": 0.0003930765637033834
+      },
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 5,
+    "bucket_sizes": [
+      2445,
+      2542,
+      2575,
+      2555,
+      2576,
+      2508,
+      2552,
+      2505,
+      2548,
+      2486,
+      2472,
+      2521,
+      2431,
+      2512,
+      2523,
+      2569
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.0672781229087349e-05,
+        "collision_probability": 0.0004089892247684267
+      },
+      {
+        "proposal_error": 6.6753540686795494e-06,
+        "collision_probability": 0.00039338577865437503
+      },
+      {
+        "proposal_error": 5.6887892822427905e-06,
+        "collision_probability": 0.0003883450960994197
+      },
+      {
+        "proposal_error": 6.2678804446253445e-06,
+        "collision_probability": 0.0003913845261373992
+      },
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.0003881943623777501
+      },
+      {
+        "proposal_error": 7.869914579007293e-06,
+        "collision_probability": 0.0003987178071119959
+      },
+      {
+        "proposal_error": 6.359660166371178e-06,
+        "collision_probability": 0.0003918445457377921
+      },
+      {
+        "proposal_error": 7.985008392321466e-06,
+        "collision_probability": 0.00039919522157732515
+      },
+      {
+        "proposal_error": 6.484115414876544e-06,
+        "collision_probability": 0.00039245958862403846
+      },
+      {
+        "proposal_error": 8.75382178876752e-06,
+        "collision_probability": 0.00040224557217943965
+      },
+      {
+        "proposal_error": 9.367017322095906e-06,
+        "collision_probability": 0.0004045231658814027
+      },
+      {
+        "proposal_error": 7.38994177403718e-06,
+        "collision_probability": 0.00039666212620972045
+      },
+      {
+        "proposal_error": 1.1419560927104592e-05,
+        "collision_probability": 0.00041134395763756446
+      },
+      {
+        "proposal_error": 7.719018747157035e-06,
+        "collision_probability": 0.00039808302628425464
+      },
+      {
+        "proposal_error": 7.3187299139297486e-06,
+        "collision_probability": 0.00039634774577776915
+      },
+      {
+        "proposal_error": 5.856692821939321e-06,
+        "collision_probability": 0.00038925196054923755
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 6,
+    "bucket_sizes": [
+      2477,
+      2536,
+      2573,
+      2479,
+      2488,
+      2530,
+      2451,
+      2565,
+      2668,
+      2555,
+      2496,
+      2474,
+      2443,
+      2574,
+      2518,
+      2493
+    ],
+    "statistics": [
+      {
+        "proposal_error": 9.143264394801495e-06,
+        "collision_probability": 0.00040370678787254
+      },
+      {
+        "proposal_error": 6.872201279023681e-06,
+        "collision_probability": 0.00039431634686428976
+      },
+      {
+        "proposal_error": 5.744218307752964e-06,
+        "collision_probability": 0.0003886469147293547
+      },
+      {
+        "proposal_error": 9.05525890345109e-06,
+        "collision_probability": 0.00040338115755125554
+      },
+      {
+        "proposal_error": 8.669544802532409e-06,
+        "collision_probability": 0.00040192229139489506
+      },
+      {
+        "proposal_error": 7.07482060094076e-06,
+        "collision_probability": 0.0003952513242735977
+      },
+      {
+        "proposal_error": 1.0367794249198924e-05,
+        "collision_probability": 0.0004079882760203794
+      },
+      {
+        "proposal_error": 5.971357371974311e-06,
+        "collision_probability": 0.0003898588917439905
+      },
+      {
+        "proposal_error": 3.6220743756488636e-06,
+        "collision_probability": 0.00037480987851023156
+      },
+      {
+        "proposal_error": 6.2678804446253445e-06,
+        "collision_probability": 0.0003913845261373992
+      },
+      {
+        "proposal_error": 8.34043018286273e-06,
+        "collision_probability": 0.00040063434263372903
+      },
+      {
+        "proposal_error": 9.276870023865247e-06,
+        "collision_probability": 0.00040419621922054905
+      },
+      {
+        "proposal_error": 1.0776413399193915e-05,
+        "collision_probability": 0.00040932396532821245
+      },
+      {
+        "proposal_error": 5.7164369795539015e-06,
+        "collision_probability": 0.0003884959468379747
+      },
+      {
+        "proposal_error": 7.498053648492599e-06,
+        "collision_probability": 0.00039713463222901854
+      },
+      {
+        "proposal_error": 8.462366088848195e-06,
+        "collision_probability": 0.00040111635593427736
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 7,
+    "bucket_sizes": [
+      2432,
+      2559,
+      2538,
+      2524,
+      2501,
+      2539,
+      2421,
+      2592,
+      2599,
+      2608,
+      2555,
+      2578,
+      2420,
+      2452,
+      2457,
+      2545
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.1364537872945713e-05,
+        "collision_probability": 0.00041117486474576354
+      },
+      {
+        "proposal_error": 6.147553496298776e-06,
+        "collision_probability": 0.0003907728428813447
+      },
+      {
+        "proposal_error": 6.805952369592202e-06,
+        "collision_probability": 0.00039400566908774366
+      },
+      {
+        "proposal_error": 7.283380331891913e-06,
+        "collision_probability": 0.00039619074219331477
+      },
+      {
+        "proposal_error": 8.141074769085855e-06,
+        "collision_probability": 0.00039983355374695
+      },
+      {
+        "proposal_error": 6.773066491669237e-06,
+        "collision_probability": 0.00039385051355493263
+      },
+      {
+        "proposal_error": 1.1984574466443483e-05,
+        "collision_probability": 0.0004130425572093648
+      },
+      {
+        "proposal_error": 5.238616130772466e-06,
+        "collision_probability": 0.00038579842700504127
+      },
+      {
+        "proposal_error": 5.063716266214223e-06,
+        "collision_probability": 0.00038475947387259544
+      },
+      {
+        "proposal_error": 4.847352903103003e-06,
+        "collision_probability": 0.0003834318655365474
+      },
+      {
+        "proposal_error": 6.2678804446253445e-06,
+        "collision_probability": 0.0003913845261373992
+      },
+      {
+        "proposal_error": 5.606641598201958e-06,
+        "collision_probability": 0.0003878932454423527
+      },
+      {
+        "proposal_error": 1.2042582635508908e-05,
+        "collision_probability": 0.00041321318801198874
+      },
+      {
+        "proposal_error": 1.0317812619476124e-05,
+        "collision_probability": 0.000407821926789605
+      },
+      {
+        "proposal_error": 1.0071476354569047e-05,
+        "collision_probability": 0.0004069922088544191
+      },
+      {
+        "proposal_error": 6.579043712808734e-06,
+        "collision_probability": 0.0003929221382942139
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 8,
+    "bucket_sizes": [
+      2565,
+      2501,
+      2487,
+      2567,
+      2527,
+      2542,
+      2499,
+      2504,
+      2575,
+      2494,
+      2528,
+      2423,
+      2543,
+      2585,
+      2479,
+      2501
+    ],
+    "statistics": [
+      {
+        "proposal_error": 5.971357371974311e-06,
+        "collision_probability": 0.0003898588917439905
+      },
+      {
+        "proposal_error": 8.141074769085855e-06,
+        "collision_probability": 0.00039983355374695
+      },
+      {
+        "proposal_error": 8.711581939811455e-06,
+        "collision_probability": 0.000402083866874548
+      },
+      {
+        "proposal_error": 5.913748711165443e-06,
+        "collision_probability": 0.0003895551899259556
+      },
+      {
+        "proposal_error": 7.178347207732564e-06,
+        "collision_probability": 0.00039572047620124994
+      },
+      {
+        "proposal_error": 6.6753540686795494e-06,
+        "collision_probability": 0.00039338577865437503
+      },
+      {
+        "proposal_error": 8.220241812133196e-06,
+        "collision_probability": 0.00040015348522945697
+      },
+      {
+        "proposal_error": 8.023743777679436e-06,
+        "collision_probability": 0.00039935461365059425
+      },
+      {
+        "proposal_error": 5.6887892822427905e-06,
+        "collision_probability": 0.0003883450960994197
+      },
+      {
+        "proposal_error": 8.421525063973555e-06,
+        "collision_probability": 0.00040095555614493597
+      },
+      {
+        "proposal_error": 7.143672015605631e-06,
+        "collision_probability": 0.00039556396863544874
+      },
+      {
+        "proposal_error": 1.1869390507831273e-05,
+        "collision_probability": 0.00041270171744485116
+      },
+      {
+        "proposal_error": 6.643095825482842e-06,
+        "collision_probability": 0.00039323111044256803
+      },
+      {
+        "proposal_error": 5.419522864274371e-06,
+        "collision_probability": 0.0003868430023155338
+      },
+      {
+        "proposal_error": 9.05525890345109e-06,
+        "collision_probability": 0.00040338115755125554
+      },
+      {
+        "proposal_error": 8.141074769085855e-06,
+        "collision_probability": 0.00039983355374695
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 9,
+    "bucket_sizes": [
+      2617,
+      2483,
+      2435,
+      2417,
+      2469,
+      2565,
+      2510,
+      2560,
+      2578,
+      2534,
+      2515,
+      2596,
+      2602,
+      2496,
+      2439,
+      2504
+    ],
+    "statistics": [
+      {
+        "proposal_error": 4.640185988833702e-06,
+        "collision_probability": 0.00038211338160147053
+      },
+      {
+        "proposal_error": 8.881767350104508e-06,
+        "collision_probability": 0.0004027314686062675
+      },
+      {
+        "proposal_error": 1.120104574985632e-05,
+        "collision_probability": 0.00041066841808707504
+      },
+      {
+        "proposal_error": 1.2218287885291527e-05,
+        "collision_probability": 0.00041372592618247234
+      },
+      {
+        "proposal_error": 9.503874319972186e-06,
+        "collision_probability": 0.00040501457770254166
+      },
+      {
+        "proposal_error": 5.971357371974311e-06,
+        "collision_probability": 0.0003898588917439905
+      },
+      {
+        "proposal_error": 7.794103494236098e-06,
+        "collision_probability": 0.0003984001640867698
+      },
+      {
+        "proposal_error": 6.117832475129245e-06,
+        "collision_probability": 0.0003906202204589902
+      },
+      {
+        "proposal_error": 5.606641598201958e-06,
+        "collision_probability": 0.0003878932454423527
+      },
+      {
+        "proposal_error": 6.939091495157197e-06,
+        "collision_probability": 0.0003946275145494829
+      },
+      {
+        "proposal_error": 7.607738387777171e-06,
+        "collision_probability": 0.00039760826424849004
+      },
+      {
+        "proposal_error": 5.137950692734674e-06,
+        "collision_probability": 0.0003852040539779776
+      },
+      {
+        "proposal_error": 4.990548621040426e-06,
+        "collision_probability": 0.00038431591811275236
+      },
+      {
+        "proposal_error": 8.34043018286273e-06,
+        "collision_probability": 0.00040063434263372903
+      },
+      {
+        "proposal_error": 1.0986689483282149e-05,
+        "collision_probability": 0.00040999509091820934
+      },
+      {
+        "proposal_error": 8.023743777679436e-06,
+        "collision_probability": 0.00039935461365059425
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 10,
+    "bucket_sizes": [
+      2452,
+      2519,
+      2501,
+      2516,
+      2587,
+      2507,
+      2487,
+      2488,
+      2563,
+      2508,
+      2511,
+      2541,
+      2536,
+      2541,
+      2473,
+      2590
+    ],
+    "statistics": [
+      {
+        "proposal_error": 1.0317812619476124e-05,
+        "collision_probability": 0.000407821926789605
+      },
+      {
+        "proposal_error": 7.461842708624289e-06,
+        "collision_probability": 0.0003969770053092387
+      },
+      {
+        "proposal_error": 8.141074769085855e-06,
+        "collision_probability": 0.00039983355374695
+      },
+      {
+        "proposal_error": 7.5710006473020735e-06,
+        "collision_probability": 0.00039745026155001606
+      },
+      {
+        "proposal_error": 5.367210447864329e-06,
+        "collision_probability": 0.0003865439758832185
+      },
+      {
+        "proposal_error": 7.908094678955928e-06,
+        "collision_probability": 0.00039887681845924465
+      },
+      {
+        "proposal_error": 8.711581939811455e-06,
+        "collision_probability": 0.000402083866874548
+      },
+      {
+        "proposal_error": 8.669544802532409e-06,
+        "collision_probability": 0.00040192229139489506
+      },
+      {
+        "proposal_error": 6.029524130045404e-06,
+        "collision_probability": 0.00039016306710517473
+      },
+      {
+        "proposal_error": 7.869914579007293e-06,
+        "collision_probability": 0.0003987178071119959
+      },
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 6.7077680947408574e-06,
+        "collision_probability": 0.00039354056848163357
+      },
+      {
+        "proposal_error": 6.872201279023681e-06,
+        "collision_probability": 0.00039431634686428976
+      },
+      {
+        "proposal_error": 6.7077680947408574e-06,
+        "collision_probability": 0.00039354056848163357
+      },
+      {
+        "proposal_error": 9.321835297306867e-06,
+        "collision_probability": 0.000404359626535374
+      },
+      {
+        "proposal_error": 5.2896819805386475e-06,
+        "collision_probability": 0.000386096301415421
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 11,
+    "bucket_sizes": [
+      2570,
+      2429,
+      2466,
+      2626,
+      2503,
+      2553,
+      2488,
+      2484,
+      2511,
+      2534,
+      2550,
+      2460,
+      2466,
+      2541,
+      2551,
+      2588
+    ],
+    "statistics": [
+      {
+        "proposal_error": 5.828370516228253e-06,
+        "collision_probability": 0.00038910052268297673
+      },
+      {
+        "proposal_error": 1.1530403122040889e-05,
+        "collision_probability": 0.000411682560450897
+      },
+      {
+        "proposal_error": 9.642719784734653e-06,
+        "collision_probability": 0.00040550718356020674
+      },
+      {
+        "proposal_error": 4.441826688197443e-06,
+        "collision_probability": 0.0003808039285482588
+      },
+      {
+        "proposal_error": 8.062666037163883e-06,
+        "collision_probability": 0.00039951413293537154
+      },
+      {
+        "proposal_error": 6.328919377153589e-06,
+        "collision_probability": 0.00039169108586134294
+      },
+      {
+        "proposal_error": 8.669544802532409e-06,
+        "collision_probability": 0.00040192229139489506
+      },
+      {
+        "proposal_error": 8.838913514828595e-06,
+        "collision_probability": 0.00040256937288897987
+      },
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 6.939091495157197e-06,
+        "collision_probability": 0.0003946275145494829
+      },
+      {
+        "proposal_error": 6.4215879404919275e-06,
+        "collision_probability": 0.00039215182622279995
+      },
+      {
+        "proposal_error": 9.926491449464695e-06,
+        "collision_probability": 0.0004064959947650564
+      },
+      {
+        "proposal_error": 9.642719784734653e-06,
+        "collision_probability": 0.00040550718356020674
+      },
+      {
+        "proposal_error": 6.7077680947408574e-06,
+        "collision_probability": 0.00039354056848163357
+      },
+      {
+        "proposal_error": 6.39054944970257e-06,
+        "collision_probability": 0.0003919981258113281
+      },
+      {
+        "proposal_error": 5.341242871949083e-06,
+        "collision_probability": 0.00038639463583645345
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 12,
+    "bucket_sizes": [
+      2576,
+      2501,
+      2535,
+      2513,
+      2666,
+      2487,
+      2534,
+      2462,
+      2451,
+      2556,
+      2534,
+      2479,
+      2527,
+      2513,
+      2500,
+      2486
+    ],
+    "statistics": [
+      {
+        "proposal_error": 5.66127457655689e-06,
+        "collision_probability": 0.0003881943623777501
+      },
+      {
+        "proposal_error": 8.141074769085855e-06,
+        "collision_probability": 0.00039983355374695
+      },
+      {
+        "proposal_error": 6.905565839282627e-06,
+        "collision_probability": 0.00039447186939613714
+      },
+      {
+        "proposal_error": 7.68174658484196e-06,
+        "collision_probability": 0.0003979246464662801
+      },
+      {
+        "proposal_error": 3.6574538454340695e-06,
+        "collision_probability": 0.0003750910296724055
+      },
+      {
+        "proposal_error": 8.711581939811455e-06,
+        "collision_probability": 0.000402083866874548
+      },
+      {
+        "proposal_error": 6.939091495157197e-06,
+        "collision_probability": 0.0003946275145494829
+      },
+      {
+        "proposal_error": 9.830989958689118e-06,
+        "collision_probability": 0.0004061658562644258
+      },
+      {
+        "proposal_error": 1.0367794249198924e-05,
+        "collision_probability": 0.0004079882760203794
+      },
+      {
+        "proposal_error": 6.237580891520557e-06,
+        "collision_probability": 0.0003912314260092949
+      },
+      {
+        "proposal_error": 6.939091495157197e-06,
+        "collision_probability": 0.0003946275145494829
+      },
+      {
+        "proposal_error": 9.05525890345109e-06,
+        "collision_probability": 0.00040338115755125554
+      },
+      {
+        "proposal_error": 7.178347207732564e-06,
+        "collision_probability": 0.00039572047620124994
+      },
+      {
+        "proposal_error": 7.68174658484196e-06,
+        "collision_probability": 0.0003979246464662801
+      },
+      {
+        "proposal_error": 8.180563047524664e-06,
+        "collision_probability": 0.0003999934555781001
+      },
+      {
+        "proposal_error": 8.75382178876752e-06,
+        "collision_probability": 0.00040224557217943965
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 13,
+    "bucket_sizes": [
+      2557,
+      2532,
+      2472,
+      2490,
+      2635,
+      2565,
+      2487,
+      2487,
+      2496,
+      2608,
+      2510,
+      2527,
+      2445,
+      2554,
+      2471,
+      2484
+    ],
+    "statistics": [
+      {
+        "proposal_error": 6.207427012909493e-06,
+        "collision_probability": 0.0003910784455170572
+      },
+      {
+        "proposal_error": 7.006629191570663e-06,
+        "collision_probability": 0.0003949391732993677
+      },
+      {
+        "proposal_error": 9.367017322095906e-06,
+        "collision_probability": 0.0004045231658814027
+      },
+      {
+        "proposal_error": 8.586074797572403e-06,
+        "collision_probability": 0.0004015995292887461
+      },
+      {
+        "proposal_error": 4.2519025193365705e-06,
+        "collision_probability": 0.00037950341412307557
+      },
+      {
+        "proposal_error": 5.971357371974311e-06,
+        "collision_probability": 0.0003898588917439905
+      },
+      {
+        "proposal_error": 8.711581939811455e-06,
+        "collision_probability": 0.000402083866874548
+      },
+      {
+        "proposal_error": 8.711581939811455e-06,
+        "collision_probability": 0.000402083866874548
+      },
+      {
+        "proposal_error": 8.34043018286273e-06,
+        "collision_probability": 0.00040063434263372903
+      },
+      {
+        "proposal_error": 4.847352903103003e-06,
+        "collision_probability": 0.0003834318655365474
+      },
+      {
+        "proposal_error": 7.794103494236098e-06,
+        "collision_probability": 0.0003984001640867698
+      },
+      {
+        "proposal_error": 7.178347207732564e-06,
+        "collision_probability": 0.00039572047620124994
+      },
+      {
+        "proposal_error": 1.0672781229087349e-05,
+        "collision_probability": 0.0004089892247684267
+      },
+      {
+        "proposal_error": 6.298326372097284e-06,
+        "collision_probability": 0.0003915377460413498
+      },
+      {
+        "proposal_error": 9.412417137295741e-06,
+        "collision_probability": 0.00040468683741809106
+      },
+      {
+        "proposal_error": 8.838913514828595e-06,
+        "collision_probability": 0.00040256937288897987
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 14,
+    "bucket_sizes": [
+      2525,
+      2583,
+      2544,
+      2516,
+      2535,
+      2483,
+      2492,
+      2525,
+      2502,
+      2532,
+      2512,
+      2442,
+      2542,
+      2536,
+      2549,
+      2502
+    ],
+    "statistics": [
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      },
+      {
+        "proposal_error": 5.4723423392523265e-06,
+        "collision_probability": 0.0003871424914236615
+      },
+      {
+        "proposal_error": 6.610992620547238e-06,
+        "collision_probability": 0.0003930765637033834
+      },
+      {
+        "proposal_error": 7.5710006473020735e-06,
+        "collision_probability": 0.00039745026155001606
+      },
+      {
+        "proposal_error": 6.905565839282627e-06,
+        "collision_probability": 0.00039447186939613714
+      },
+      {
+        "proposal_error": 8.881767350104508e-06,
+        "collision_probability": 0.0004027314686062675
+      },
+      {
+        "proposal_error": 8.5034040888149e-06,
+        "collision_probability": 0.0004012772846183361
+      },
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      },
+      {
+        "proposal_error": 8.101776067348796e-06,
+        "collision_probability": 0.0003996737795834719
+      },
+      {
+        "proposal_error": 7.006629191570663e-06,
+        "collision_probability": 0.0003949391732993677
+      },
+      {
+        "proposal_error": 7.719018747157035e-06,
+        "collision_probability": 0.00039808302628425464
+      },
+      {
+        "proposal_error": 1.0828604152563998e-05,
+        "collision_probability": 0.000409491540915853
+      },
+      {
+        "proposal_error": 6.6753540686795494e-06,
+        "collision_probability": 0.00039338577865437503
+      },
+      {
+        "proposal_error": 6.872201279023681e-06,
+        "collision_probability": 0.00039431634686428976
+      },
+      {
+        "proposal_error": 6.452776355491302e-06,
+        "collision_probability": 0.00039230564711327477
+      },
+      {
+        "proposal_error": 8.101776067348796e-06,
+        "collision_probability": 0.0003996737795834719
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 15,
+    "bucket_sizes": [
+      2518,
+      2551,
+      2459,
+      2499,
+      2484,
+      2606,
+      2464,
+      2559,
+      2554,
+      2539,
+      2577,
+      2479,
+      2535,
+      2551,
+      2561,
+      2384
+    ],
+    "statistics": [
+      {
+        "proposal_error": 7.498053648492599e-06,
+        "collision_probability": 0.00039713463222901854
+      },
+      {
+        "proposal_error": 6.39054944970257e-06,
+        "collision_probability": 0.0003919981258113281
+      },
+      {
+        "proposal_error": 9.97458762331425e-06,
+        "collision_probability": 0.00040666126512025523
+      },
+      {
+        "proposal_error": 8.220241812133196e-06,
+        "collision_probability": 0.00040015348522945697
+      },
+      {
+        "proposal_error": 8.838913514828595e-06,
+        "collision_probability": 0.00040256937288897987
+      },
+      {
+        "proposal_error": 4.8946248767382635e-06,
+        "collision_probability": 0.00038372609776510334
+      },
+      {
+        "proposal_error": 9.736402302684182e-06,
+        "collision_probability": 0.00040583625296118604
+      },
+      {
+        "proposal_error": 6.147553496298776e-06,
+        "collision_probability": 0.0003907728428813447
+      },
+      {
+        "proposal_error": 6.298326372097284e-06,
+        "collision_probability": 0.0003915377460413498
+      },
+      {
+        "proposal_error": 6.773066491669237e-06,
+        "collision_probability": 0.00039385051355493263
+      },
+      {
+        "proposal_error": 5.633892226274792e-06,
+        "collision_probability": 0.00038804374553723527
+      },
+      {
+        "proposal_error": 9.05525890345109e-06,
+        "collision_probability": 0.00040338115755125554
+      },
+      {
+        "proposal_error": 6.905565839282627e-06,
+        "collision_probability": 0.00039447186939613714
+      },
+      {
+        "proposal_error": 6.39054944970257e-06,
+        "collision_probability": 0.0003919981258113281
+      },
+      {
+        "proposal_error": 6.088254362082322e-06,
+        "collision_probability": 0.00039046771711474294
+      },
+      {
+        "proposal_error": 1.4327664881659647e-05,
+        "collision_probability": 0.000419451067486753
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 16,
+    "bucket_sizes": [
+      2525,
+      2606,
+      2529,
+      2490,
+      2484,
+      2433,
+      2543,
+      2521,
+      2569,
+      2503,
+      2504,
+      2475,
+      2526,
+      2620,
+      2477,
+      2515
+    ],
+    "statistics": [
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      },
+      {
+        "proposal_error": 4.8946248767382635e-06,
+        "collision_probability": 0.00038372609776510334
+      },
+      {
+        "proposal_error": 7.1091634119941964e-06,
+        "collision_probability": 0.000395407584708224
+      },
+      {
+        "proposal_error": 8.586074797572403e-06,
+        "collision_probability": 0.0004015995292887461
+      },
+      {
+        "proposal_error": 8.838913514828595e-06,
+        "collision_probability": 0.00040256937288897987
+      },
+      {
+        "proposal_error": 1.1309778495464546e-05,
+        "collision_probability": 0.0004110059106367177
+      },
+      {
+        "proposal_error": 6.643095825482842e-06,
+        "collision_probability": 0.00039323111044256803
+      },
+      {
+        "proposal_error": 7.38994177403718e-06,
+        "collision_probability": 0.00039666212620972045
+      },
+      {
+        "proposal_error": 5.856692821939321e-06,
+        "collision_probability": 0.00038925196054923755
+      },
+      {
+        "proposal_error": 8.062666037163883e-06,
+        "collision_probability": 0.00039951413293537154
+      },
+      {
+        "proposal_error": 8.023743777679436e-06,
+        "collision_probability": 0.00039935461365059425
+      },
+      {
+        "proposal_error": 9.232120467637616e-06,
+        "collision_probability": 0.0004040329437777256
+      },
+      {
+        "proposal_error": 7.213189788132658e-06,
+        "collision_probability": 0.0003958771075518335
+      },
+      {
+        "proposal_error": 4.573106322179251e-06,
+        "collision_probability": 0.00038167589840065736
+      },
+      {
+        "proposal_error": 9.143264394801495e-06,
+        "collision_probability": 0.00040370678787254
+      },
+      {
+        "proposal_error": 7.607738387777171e-06,
+        "collision_probability": 0.00039760826424849004
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 17,
+    "bucket_sizes": [
+      2481,
+      2557,
+      2446,
+      2525,
+      2567,
+      2523,
+      2511,
+      2566,
+      2525,
+      2509,
+      2516,
+      2543,
+      2523,
+      2523,
+      2516,
+      2489
+    ],
+    "statistics": [
+      {
+        "proposal_error": 8.968095895642031e-06,
+        "collision_probability": 0.0004030560515493385
+      },
+      {
+        "proposal_error": 6.207427012909493e-06,
+        "collision_probability": 0.0003910784455170572
+      },
+      {
+        "proposal_error": 1.0621337432678835e-05,
+        "collision_probability": 0.0004088220594624829
+      },
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      },
+      {
+        "proposal_error": 5.913748711165443e-06,
+        "collision_probability": 0.0003895551899259556
+      },
+      {
+        "proposal_error": 7.3187299139297486e-06,
+        "collision_probability": 0.00039634774577776915
+      },
+      {
+        "proposal_error": 7.75647076259771e-06,
+        "collision_probability": 0.0003982415321077791
+      },
+      {
+        "proposal_error": 5.942483613457277e-06,
+        "collision_probability": 0.00038970698171102353
+      },
+      {
+        "proposal_error": 7.248200560381774e-06,
+        "collision_probability": 0.00039603386283363387
+      },
+      {
+        "proposal_error": 7.831917809262969e-06,
+        "collision_probability": 0.0003985589223713793
+      },
+      {
+        "proposal_error": 7.5710006473020735e-06,
+        "collision_probability": 0.00039745026155001606
+      },
+      {
+        "proposal_error": 6.643095825482842e-06,
+        "collision_probability": 0.00039323111044256803
+      },
+      {
+        "proposal_error": 7.3187299139297486e-06,
+        "collision_probability": 0.00039634774577776915
+      },
+      {
+        "proposal_error": 7.3187299139297486e-06,
+        "collision_probability": 0.00039634774577776915
+      },
+      {
+        "proposal_error": 7.5710006473020735e-06,
+        "collision_probability": 0.00039745026155001606
+      },
+      {
+        "proposal_error": 8.627709409424056e-06,
+        "collision_probability": 0.00040176084558477936
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 18,
+    "bucket_sizes": [
+      2485,
+      2585,
+      2514,
+      2462,
+      2491,
+      2619,
+      2484,
+      2495,
+      2523,
+      2571,
+      2483,
+      2605,
+      2444,
+      2553,
+      2520,
+      2486
+    ],
+    "statistics": [
+      {
+        "proposal_error": 8.796265321521084e-06,
+        "collision_probability": 0.00040240740746551833
+      },
+      {
+        "proposal_error": 5.419522864274371e-06,
+        "collision_probability": 0.0003868430023155338
+      },
+      {
+        "proposal_error": 7.644653416679677e-06,
+        "collision_probability": 0.00039776639250417405
+      },
+      {
+        "proposal_error": 9.830989958689118e-06,
+        "collision_probability": 0.0004061658562644258
+      },
+      {
+        "proposal_error": 8.544640008634094e-06,
+        "collision_probability": 0.0004014383423515862
+      },
+      {
+        "proposal_error": 4.5953583578573935e-06,
+        "collision_probability": 0.00038182161485523814
+      },
+      {
+        "proposal_error": 8.838913514828595e-06,
+        "collision_probability": 0.00040256937288897987
+      },
+      {
+        "proposal_error": 8.380880073915632e-06,
+        "collision_probability": 0.00040079488509608193
+      },
+      {
+        "proposal_error": 7.3187299139297486e-06,
+        "collision_probability": 0.00039634774577776915
+      },
+      {
+        "proposal_error": 5.800184429158986e-06,
+        "collision_probability": 0.00038894920251539283
+      },
+      {
+        "proposal_error": 8.881767350104508e-06,
+        "collision_probability": 0.0004027314686062675
+      },
+      {
+        "proposal_error": 4.918432510122351e-06,
+        "collision_probability": 0.00038387338317114836
+      },
+      {
+        "proposal_error": 1.072447282225612e-05,
+        "collision_probability": 0.0004091565266680815
+      },
+      {
+        "proposal_error": 6.328919377153589e-06,
+        "collision_probability": 0.00039169108586134294
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.00039681950335215496
+      },
+      {
+        "proposal_error": 8.75382178876752e-06,
+        "collision_probability": 0.00040224557217943965
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "trial": 19,
+    "bucket_sizes": [
+      2538,
+      2403,
+      2527,
+      2540,
+      2420,
+      2594,
+      2510,
+      2520,
+      2552,
+      2453,
+      2559,
+      2545,
+      2449,
+      2591,
+      2509,
+      2610
+    ],
+    "statistics": [
+      {
+        "proposal_error": 6.805952369592202e-06,
+        "collision_probability": 0.00039400566908774366
+      },
+      {
+        "proposal_error": 1.307255442343423e-05,
+        "collision_probability": 0.0004161356034427279
+      },
+      {
+        "proposal_error": 7.178347207732564e-06,
+        "collision_probability": 0.00039572047620124994
+      },
+      {
+        "proposal_error": 6.740338651826452e-06,
+        "collision_probability": 0.0003936954800673949
+      },
+      {
+        "proposal_error": 1.2042582635508908e-05,
+        "collision_probability": 0.00041321318801198874
+      },
+      {
+        "proposal_error": 5.1880405955681864e-06,
+        "collision_probability": 0.0003855010115449404
+      },
+      {
+        "proposal_error": 7.794103494236098e-06,
+        "collision_probability": 0.0003984001640867698
+      },
+      {
+        "proposal_error": 7.4258056940775575e-06,
+        "collision_probability": 0.00039681950335215496
+      },
+      {
+        "proposal_error": 6.359660166371178e-06,
+        "collision_probability": 0.0003918445457377921
+      },
+      {
+        "proposal_error": 1.0268070633554389e-05,
+        "collision_probability": 0.00040765571299266045
+      },
+      {
+        "proposal_error": 6.147553496298776e-06,
+        "collision_probability": 0.0003907728428813447
+      },
+      {
+        "proposal_error": 6.579043712808734e-06,
+        "collision_probability": 0.0003929221382942139
+      },
+      {
+        "proposal_error": 1.0468481038185407e-05,
+        "collision_probability": 0.0004083213814432828
+      },
+      {
+        "proposal_error": 5.264087471949804e-06,
+        "collision_probability": 0.0003859473067752488
+      },
+      {
+        "proposal_error": 7.831917809262969e-06,
+        "collision_probability": 0.0003985589223713793
+      },
+      {
+        "proposal_error": 4.800535008338688e-06,
+        "collision_probability": 0.00038313808389066036
+      }
+    ]
+  }
+]

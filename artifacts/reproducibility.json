@@ -1,0 +1,16 @@
+{
+  "generation_modules_match_run_manifest": {
+    "source.py": true,
+    "protocol.py": true,
+    "moderators.py": true,
+    "experiment.py": true,
+    "evaluate.py": true,
+    "analysis.py": true
+  },
+  "all_generation_modules_unchanged": true,
+  "cpu_name": "11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz",
+  "logical_cpu_count": 8,
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "measurement_note": "CPU name read from Windows processor registry; RAM and physical core count not inferred."
+}

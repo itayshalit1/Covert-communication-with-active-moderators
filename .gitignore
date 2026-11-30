@@ -1,0 +1,22 @@
+# Python caches and local environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+tmp/
+
+# Private decoding/replay records are not public experiment data.
+private_results/
+**/private_results/
+
+# Local credentials and editor state.
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

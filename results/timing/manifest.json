@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "run_id": "02cc7f44b0fe7d1c265e197fb051bd44",
+  "status": "complete",
+  "started_at_utc": "2026-11-29T04:29:51.615767+00:00",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "code_sha256": {
+    "__init__.py": "fcb63d63f2844d7607f9de6c7c476ce839d6f07d108c8f1b7dc7e53542c57eb9",
+    "analysis.py": "814d96b8af88d92ac68ce60cd067a7cf25fce1b8fe24837cf05ff351ec1ae77b",
+    "audit.py": "1ab6d1434a91f14498049741052741fb71bae8c4fd6fb510d9999dcd15ccad53",
+    "evaluate.py": "1576c579742cb6445d621b962a601787291dc3da95ca6ac73853460696e66ef7",
+    "experiment.py": "bc66f53b70ba5c9ac1e5415c75e95152edccb6793dab71557568a28b3bdad52d",
+    "moderators.py": "edc2548e4915392ec68ccdb573338f568e37fa431a7716596cafa4f237e1c212",
+    "package.py": "22fbca84762b5920c144de2428d31a5a43600dd36f7f9977cdfde7af43416a03",
+    "protocol.py": "7fc6f107849100e55204b6e2551f2184017a41ef85d5d0f89498c44122b1d794",
+    "source.py": "e96b62acfcdf809bcc0453e4b87eb43bf248baec513dc62e71e6a37cb042f3c6",
+    "summarize.py": "8ec5910b5eafa1b54e9c7ce9ef0e168466e941cdee708852e23ccefe019687a4",
+    "timing.py": "44e8d047bdc311285f3d37d934ac98f3634fa33f7e9a262ab9912029369b5ab9",
+    "write_report.py": "482d66b816b6cbfc726e09efa72650c273a2518de381e981d7ebc358e5edca17"
+  },
+  "plan": {
+    "suite": "timing",
+    "workers": 1,
+    "cells": [
+      {
+        "cell": "timing_forward",
+        "config": {
+          "n": 20,
+          "rounds": 32,
+          "chunk_bits": 4,
+          "cutoff": 183,
+          "direction": "alice-to-bob"
+        },
+        "probes": 1,
+        "policy": "forward",
+        "trials": 30,
+        "bounds": {
+          "support_size": 2432902008176640000,
+          "entropy_bits_per_schedule": 61.07738392090622,
+          "reference_entropy_bits_per_session": 1954.476285468999,
+          "nominal_utilization": 0.0654906897318966,
+          "payload_bits": 128,
+          "proposal_budget": 32,
+          "fixed_candidate_draws": 5856,
+          "cutoff_bound": 0.00023762578221048184,
+          "collision_bound": 2.1903718201925594e-13,
+          "collision_bound_unclipped": 2.1903718201925594e-13,
+          "recovery_error_bound_without_prf": 0.00023762578242951903,
+          "ideal_expected_early_stop_draws": 511.9961979874846,
+          "bits_per_raw_candidate": 0.02185792349726776,
+          "source_entropy_utilization": 0.0003578726214857738,
+          "qualification": "Analytic bounds, not observed rates. Add PRF distinguishing advantage. Independent honest draws and a frozen-state sampling/selection moderator are assumed; timing and internal work are excluded from its view. Nominal utilization divides by unmoderated reference entropy."
+        }
+      },
+      {
+        "cell": "timing_random",
+        "config": {
+          "n": 20,
+          "rounds": 32,
+          "chunk_bits": 4,
+          "cutoff": 183,
+          "direction": "alice-to-bob"
+        },
+        "probes": 4,
+        "policy": "random",
+        "trials": 30,
+        "bounds": {
+          "support_size": 2432902008176640000,
+          "entropy_bits_per_schedule": 61.07738392090622,
+          "reference_entropy_bits_per_session": 1954.476285468999,
+          "nominal_utilization": 0.0654906897318966,
+          "payload_bits": 128,
+          "proposal_budget": 128,
+          "fixed_candidate_draws": 23424,
+          "cutoff_bound": 0.0009505031288419274,
+          "collision_bound": 3.5190369243093645e-12,
+          "collision_bound_unclipped": 3.5190369243093645e-12,
+          "recovery_error_bound_without_prf": 0.0009505031323609643,
+          "ideal_expected_early_stop_draws": 2047.9847919499384,
+          "bits_per_raw_candidate": 0.00546448087431694,
+          "source_entropy_utilization": 8.946815537144344e-05,
+          "qualification": "Analytic bounds, not observed rates. Add PRF distinguishing advantage. Independent honest draws and a frozen-state sampling/selection moderator are assumed; timing and internal work are excluded from its view. Nominal utilization divides by unmoderated reference entropy."
+        }
+      },
+      {
+        "cell": "timing_ordering",
+        "config": {
+          "n": 20,
+          "rounds": 32,
+          "chunk_bits": 4,
+          "cutoff": 183,
+          "direction": "alice-to-bob"
+        },
+        "probes": 4,
+        "policy": "ordering",
+        "trials": 30,
+        "bounds": {
+          "support_size": 2432902008176640000,
+          "entropy_bits_per_schedule": 61.07738392090622,
+          "reference_entropy_bits_per_session": 1954.476285468999,
+          "nominal_utilization": 0.0654906897318966,
+          "payload_bits": 128,
+          "proposal_budget": 128,
+          "fixed_candidate_draws": 23424,
+          "cutoff_bound": 0.0009505031288419274,
+          "collision_bound": 3.5190369243093645e-12,
+          "collision_bound_unclipped": 3.5190369243093645e-12,
+          "recovery_error_bound_without_prf": 0.0009505031323609643,
+          "ideal_expected_early_stop_draws": 2047.9847919499384,
+          "bits_per_raw_candidate": 0.00546448087431694,
+          "source_entropy_utilization": 8.946815537144344e-05,
+          "qualification": "Analytic bounds, not observed rates. Add PRF distinguishing advantage. Independent honest draws and a frozen-state sampling/selection moderator are assumed; timing and internal work are excluded from its view. Nominal utilization divides by unmoderated reference entropy."
+        }
+      }
+    ],
+    "warmup_covert_sessions_excluded": 3,
+    "interleaved_policies": true,
+    "collision_trials_per_n": 0
+  },
+  "randomness": "fresh OS-backed secrets/SystemRandom; no public secret seed",
+  "source": "uniform integer rank followed by bijective lexicographic unranking",
+  "timing": "sequential; excludes initialization and writing; includes evaluator instrumentation",
+  "private_replay_relative_to_project": "private_results\\02cc7f44b0fe7d1c265e197fb051bd44",
+  "limitations": [
+    "No timing or work-count covertness",
+    "No malicious-process isolation",
+    "Empirical measurements do not prove computational indistinguishability"
+  ],
+  "finished_at_utc": "2026-11-29T04:30:55.322105+00:00"
+}
